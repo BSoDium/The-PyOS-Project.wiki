@@ -63,9 +63,14 @@ It is also very important to note that you may not load multiple light emitters.
 
 ## Frequently asked questions
 > What is the *real* time scale ? Like what is the initial time scale, in comparison to ours ?
+
 There's currently no way to know it, it depends on you computer's performances, as the time_scale variable is initialized at 5.<br>
 The position of each body is updated every frame: let's create a `framerate` variable, the coeficient between real and simulated time will be `time_coeficient=time_scale*framerate`, which gives us for instance, with a framerate of 40 fps, and a time_scale of 5s/f (seconds per frame), a time_coeficient of 200 
+
 > How many bodies can the algorithm handle without crashing ?
+
 Same answer, it depends on you CPU and/or GPU, but there's no theorical limit
+
 > I found a bug in the algorithm / it crashes sometimes, what should I do?
+
 Please create an issue in the **issue** section of the repository, and explain what you were doing before the bug happened (what you were doing in the program, not in real life, lmao I don't care about your dog eating donuts or whatever)
