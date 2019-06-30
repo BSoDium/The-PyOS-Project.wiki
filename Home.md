@@ -54,7 +54,7 @@ By aproximately, I mean the min and max values are 4.97 and 5.03 (of course you 
 > Why ? you may ask<br>
 Because the planet's hitbox is defined to match a 10 x 10 x 10 planet, and not a 3.14 x 803 x 42 one, so stop asking stupid questions and read the wiki til the end.
 
-> Why are you saying the planet must be 10*10*10 large ? Didn't you tell us the radius had to be 5 units ? That's impossible<br>
+> Why are you saying the planet must be 10 x 10 x 10 large ? Didn't you tell us the radius had to be 5 units ? That's impossible<br>
 Of course it's possible. A sphere's diameter equals twice its radius, that's why.
 
 ### Warnings
