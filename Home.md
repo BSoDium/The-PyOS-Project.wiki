@@ -46,7 +46,7 @@ For each body, you must add this pattern to the `self.data` list, containing the
 - static: boolean, defines if the body can accelerate/decelerate using engines (not implemented yet)
 - [files]: panda3d readfiles list (first file must be the ground, the others are atmosphere models). The structure of this list is: [filepath0,(H,p,r),filepath1,(H,p,r)]
 - id: string, defines the name of the body 
-- lightsource: boolean, defines if the body emits light or not
+- lightsource: boolean, defines if the body emits light or not.<br>
 If you want the hitbox to be correctly scaled, and your body to have reasonable proportions, your 3d model must be a 5*5 sphere, or at least have these proportions.
 ### Creating and importing 3d models
 You will need a 3d editor, and for that purpose, I recommend you **Blender**. Tutorials are available on the net, that show you how to install the .egg exportation module. When you eventually manage to create your own .egg 3d file, make sure the radius of the sphere (RIP flat-earthers) equals aproximately **5** 3d units.<br>
