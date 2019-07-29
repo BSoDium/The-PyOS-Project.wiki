@@ -52,9 +52,11 @@ If you want the hitbox to be correctly scaled, and your body to have reasonable 
 You will need a 3d editor, and for that purpose, I recommend you **Blender**. Tutorials are available on the net, that show you how to install the .egg exportation module. When you eventually manage to create your own .egg 3d file, make sure the radius of the sphere (RIP flat-earthers) equals aproximately **5** 3d units.<br>
 By aproximately, I mean the min and max values are 4.97 and 5.03 (of course you can try other values, just be aware of the danger, comrade).
 > Why ? you may ask<br>
+
 Because the planet's hitbox is defined to match a 10 x 10 x 10 planet, and not a 3.14 x 803 x 42 one, so stop asking stupid questions and read the wiki til the end.
 
 > Why are you saying the planet must be 10 x 10 x 10 large ? Didn't you tell us the radius had to be 5 units ? That's impossible<br>
+
 Of course it's possible. A sphere's diameter equals twice its radius, that's why.
 
 ### Warnings
