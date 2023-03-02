@@ -1,10 +1,10 @@
 # Hello there !
-If you came here, you might be looking for help. Well lucky you, I've recently created this short wiki.
+If you came here, you might be looking for help. Well lucky you, I've created this short wiki.
 ## Displacement
 
 Currently, I'm working on wasd key movement, but there is still no settings menu, so you'll have to switch your keyboard to azerty mode: to do so, press ` [win]+[spacebar] `<br>
-![zqsd](https://lh3.googleusercontent.com/L4rmr590SJXTSMWhGLIDl26gS5AqXGqj3Rn4LwNPoL1Q7dOSNIBTVMYzGWYK1HJmvgEiND5BzU4bdIbm6ezc9TGtwRdOjmq-9RVeFk_uSWbZDyHHLd7iLaifRypKKFsz7no6vSSVmkGH4ixxITf5WCp8se4_Oh4It5opQfJ17Mr55sEmWUM8xvpCHHX1oi__1cXrRN6VVQlUuNM_uT0qKDtB-XZoQX8l2_1YSzJFdkb47wbG_utVHFDGZ_a5LD4RSUcHJ1y0YXA_mMmzJMXI7uHVf1rnNFg6fFsMq6phhol0QnRemsn-05WoidUiMMCXPvRppFLjkTW-dWluS_Yi5cE_cNZxaWVulYghZ-WGLFdI3dRO_M6gu8UEcaajkWBKbkRrbS4QRlBlymbt-1IZ6-puRVF4g2x2886PF-1t0Q6D3uL-0De8dTCRaBKq_YYsFSVT1U39ppwcI10zuVmtBW2HkuFMDD2-hQDnPxVXPvmlbX6A_gGO0X-wzELcfXraMh_Vh7KuAmKy4PNgyDoFHKLPC4GpY0FJPCM9bmqIO8Vh7TXN2g4FgY8zc1Pt1sX7usC8Jb9HBcXX4a_5e-RJVOoHYIcwedKPx1kpmvEK-3w6UnWVpRXS2ovfJhM=w1600-h786)<br>
-*That pic is pretty big btw gotta change this*<br>
+![zqsd](https://lh3.googleusercontent.com/L4rmr590SJXTSMWhGLIDl26gS5AqXGqj3Rn4LwNPoL1Q7dOSNIBTVMYzGWYK1HJmvgEiND5BzU4bdIbm6ezc9TGtwRdOjmq-9RVeFk_uSWbZDyHHLd7iLaifRypKKFsz7no6vSSVmkGH4ixxITf5WCp8se4_Oh4It5opQfJ17Mr55sEmWUM8xvpCHHX1oi__1cXrRN6VVQlUuNM_uT0qKDtB-XZoQX8l2_1YSzJFdkb47wbG_utVHFDGZ_a5LD4RSUcHJ1y0YXA_mMmzJMXI7uHVf1rnNFg6fFsMq6phhol0QnRemsn-05WoidUiMMCXPvRppFLjkTW-dWluS_Yi5cE_cNZxaWVulYghZ-WGLFdI3dRO_M6gu8UEcaajkWBKbkRrbS4QRlBlymbt-1IZ6-puRVF4g2x2886PF-1t0Q6D3uL-0De8dTCRaBKq_YYsFSVT1U39ppwcI10zuVmtBW2HkuFMDD2-hQDnPxVXPvmlbX6A_gGO0X-wzELcfXraMh_Vh7KuAmKy4PNgyDoFHKLPC4GpY0FJPCM9bmqIO8Vh7TXN2g4FgY8zc1Pt1sX7usC8Jb9HBcXX4a_5e-RJVOoHYIcwedKPx1kpmvEK-3w6UnWVpRXS2ovfJhM=w1600-h786)
+
 Moving the camera (your point of view) is pretty simple, just use `z` to go forward, `s` to go backwards, and `q` or `d` for lateral movement.
 In case you didn't notice yet, the camera's orientation is fully controled by mouse: just move it to look around.
 
